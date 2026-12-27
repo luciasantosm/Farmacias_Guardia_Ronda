@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmacias de Guardia - Ronda</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f7f6;
+      color: #222;
+      padding: 16px;
+      line-height: 1.5;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      background: #007a5e;
+      color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header h1 { font-size: 1.4rem; margin-bottom: 4px; }
+    header p { font-size: 0.95rem; opacity: 0.9; }
+    .table-wrapper {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      overflow-x: auto;
+      padding: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 520px; }
+    th, td {
+      padding: 14px 12px;
+      text-align: left;
+      border-bottom: 1px solid #e6ecea;
+      font-size: 0.92rem;
+      vertical-align: top;
+    }
+    th {
+      background-color: #eaf3f0;
+      color: #005b46;
+      font-weight: 600;
+    }
+    tr:last-child td { border-bottom: none; }
+    .badge {
+      display: inline-block;
+      background: #e3f2ed;
+      color: #00614a;
+      font-weight: 600;
+      font-size: 0.78rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+    }
+    .horario { font-size: 0.88rem; color: #444; }
+    .subdato { font-size: 0.84rem; color: #666; margin-top: 2px; }
+    .status { text-align: center; padding: 24px; color: #555; }
+    a.link-dato { color: #007a5e; text-decoration: none; font-weight: 600; }
+    a.link-dato:hover { text-decoration: underline; }
+    footer { text-align: center; margin-top: 20px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #007a5e;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Farmacias de Guardia — Ronda</h1>
+      <p>Guardias para el 27/12/2026</p>
+    </header>
+    <div class="table-wrapper">
+      
+        <table>
+          <thead>
+            <tr>
+              <th>Tipo y Horario</th>
+              <th>Dirección</th>
+              <th>Teléfono</th>
+              <th>Información</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+                    <tr>
+                      <td>
+                        <div class="badge">GUARDIAS TODO EL DÍA</div>
+                        <div class="horario">De 9:30 de hoy a 9:30 de mañana</div>
+                      </td>
+                      <td><a class="link-dato" href="https://www.google.com/maps/search/?api=1&query=ESPINEL%2C+38%2C+29400+Ronda" target="_blank" rel="noopener">ESPINEL, 38</a><div class="subdato">29400 Ronda</div></td>
+                      <td>—</td>
+                      <td>—</td>
+                    </tr>
+                    
+          </tbody>
+        </table>
+        
+    </div>
+    <footer>
+      <a class="btn" href="https://www.icofma.es/farmacias-guardia/" target="_blank" rel="noopener">
+        Abrir buscador oficial de ICOFMA
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
