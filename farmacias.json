@@ -1,0 +1,38 @@
+{
+  "fecha": "2026-12-27",
+  "poblacion": "Ronda",
+  "datos": {
+    "titulo": "RONDA 27/12/2026",
+    "ubicacion": "Ronda",
+    "fecha_es": "27/12/2026",
+    "total": 1,
+    "grupos": [
+      {
+        "tipo_guardia": "GUARDIAS TODO EL DÍA",
+        "horarios": [
+          {
+            "horario": "De 9:30 de hoy a 9:30 de mañana",
+            "sectores": [
+              {
+                "nombre": "RONDA",
+                "farmacias": [
+                  {
+                    "direccion_guardia": "ESPINEL, 38 - Ronda",
+                    "titular": "",
+                    "direccion_ficha": "ESPINEL, 38",
+                    "localidad_ficha": "Ronda",
+                    "codigo_postal": "29400",
+                    "telefono": "",
+                    "fax": "",
+                    "mail": "",
+                    "observaciones": ""
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
