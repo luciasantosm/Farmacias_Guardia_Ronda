@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "poblacion": "Ronda",
   "datos": {
-    "titulo": "RONDA 28/12/2026",
+    "titulo": "RONDA 29/12/2026",
     "ubicacion": "Ronda",
-    "fecha_es": "28/12/2026",
+    "fecha_es": "29/12/2026",
     "total": 1,
     "grupos": [
       {
@@ -17,9 +17,9 @@
                 "nombre": "RONDA",
                 "farmacias": [
                   {
-                    "direccion_guardia": "PLAZA DE ESPAÑA, 5 - Ronda",
+                    "direccion_guardia": "DOLORES PEÑA, 5 - Ronda",
                     "titular": "",
-                    "direccion_ficha": "PLAZA DE ESPAÑA, 5",
+                    "direccion_ficha": "DOLORES PEÑA, 5",
                     "localidad_ficha": "Ronda",
                     "codigo_postal": "29400",
                     "telefono": "",
