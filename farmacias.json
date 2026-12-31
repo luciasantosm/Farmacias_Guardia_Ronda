@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "poblacion": "Ronda",
   "datos": {
-    "titulo": "RONDA 30/12/2026",
+    "titulo": "RONDA 31/12/2026",
     "ubicacion": "Ronda",
-    "fecha_es": "30/12/2026",
+    "fecha_es": "31/12/2026",
     "total": 1,
     "grupos": [
       {
@@ -17,9 +17,9 @@
                 "nombre": "RONDA",
                 "farmacias": [
                   {
-                    "direccion_guardia": "SETENIL, 18 - Ronda",
+                    "direccion_guardia": "ESPINEL, 126 - Ronda",
                     "titular": "",
-                    "direccion_ficha": "SETENIL, 18",
+                    "direccion_ficha": "ESPINEL, 126",
                     "localidad_ficha": "Ronda",
                     "codigo_postal": "29400",
                     "telefono": "",
